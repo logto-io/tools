@@ -1,5 +1,5 @@
 const base64_decoder = {
-  title: 'Base64 編碼 & 解碼器，原理詳解 | 私密、於瀏覽器中運行',
+  title: 'Base64 編碼 & 解碼器，原理詳解 | 私密、於瀏覽器中執行',
   description:
     '在瀏覽器中編碼與解碼 Base64 及 Base64URL 資料，所有內容都留在你的裝置上。同時講清 Base64 是什麼、如何運作、何時該用。',
   encoder: '編碼器',

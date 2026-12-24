@@ -17,27 +17,27 @@ const oauth_providers = {
   documentation_title: '{{name}} OAuth 文件和資源',
   oidc_documentation_title: '{{name}} OAuth 與 OIDC 文件和資源',
   authorization_endpoint: '{{name}} 授權端點',
-  authorization_endpoint_description: '用來重定向用戶以授予你的應用程式訪問其帳戶的端點。',
+  authorization_endpoint_description: '用來重新導向使用者以授予你的應用程式存取其帳戶的端點。',
   token_endpoint: '{{name}} 令牌端點',
-  token_endpoint_description: '用來交換授權碼或刷新令牌以獲取訪問令牌和刷新令牌的端點。',
+  token_endpoint_description: '用來交換授權碼或刷新令牌以取得存取令牌和刷新令牌的端點。',
   jwks_uri: '{{name}} JWKS URI',
   jwks_uri_description:
-    '提供用於驗證 JWT 令牌公鑰的 URI。這些密鑰用於驗證由授權伺服器發送的令牌的真實性。',
+    '提供用於驗證 JWT 令牌公鑰的 URI。這些金鑰用於驗證由授權伺服器發送的令牌的真實性。',
   revocation_endpoint: '{{name}} 撤銷端點',
   revocation_endpoint_description:
-    '用來在到期時間之前使訪問令牌或刷新令牌無效的端點，通常在用戶註銷或撤銷應用程式訪問時使用。',
-  userinfo_endpoint: '{{name}} 用戶資訊端點',
+    '用來在到期時間之前使存取令牌或刷新令牌無效的端點，通常在使用者登出或撤銷應用程式存取時使用。',
+  userinfo_endpoint: '{{name}} 使用者資訊端點',
   userinfo_endpoint_description:
-    '標準化 OAuth 端點，根據訪問令牌的範圍返回經身份驗證的用戶檔案資訊，包括有關當前用戶的聲明。',
+    '標準化 OAuth 端點，根據存取令牌的範圍返回經身份驗證的使用者檔案資訊，包括有關當前使用者的聲明。',
   end_session_endpoint: '{{name}} 結束會話端點',
   end_session_endpoint_description:
-    '用來終止用戶在身份提供者的會話的端點，通常用於實現單次登出功能。',
+    '用來終止使用者在身份提供者的會話的端點，通常用於實作單一登出功能。',
   introspection_endpoint: '{{name}} 檢查端點',
   introspection_endpoint_description:
-    '使授權方能夠檢查訪問令牌或刷新令牌的狀態和效力的端點，返回詳細的令牌元數據。',
+    '使授權方能夠檢查存取令牌或刷新令牌的狀態和效力的端點，返回詳細的令牌中繼資料。',
   oidc_discovery_endpoint: '{{name}} OIDC 發現端點',
   oidc_discovery_endpoint_description:
-    '提供 OpenID Connect 配置元數據的已知端點 (.well-known/openid-configuration)，包括所有可用的端點和支持的功能。',
+    '提供 OpenID Connect 配置中繼資料的已知端點 (.well-known/openid-configuration)，包括所有可用的端點和支援的功能。',
   issuer: '{{name}} 發行者 URL',
   issuer_description: '用於識別 OAuth/OIDC 提供者並驗證令牌的唯一識別符 URL',
   provider_not_found: '未找到供應商',
